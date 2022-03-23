@@ -15,3 +15,8 @@ I am going to create a website or web page for a university. I will make sure th
 * Implement any issue given to me by system analyst and coordinators.
 * Use object-orientated programming principles such as encapsulation, inheritance, and polymorphism.
 
+### Weekly Progress 
+* Week 1 - Started with setting up the ASP.NET MVC Project.
+* Week 2 - Working on controllers. 
+* Week 3 - Working on Models.
+* Week 4 - Working on Views.
